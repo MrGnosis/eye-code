@@ -1,0 +1,30 @@
+# EYE-CODE Dependencies
+
+# Core framework
+typer>=0.9.0
+pydantic>=1.10.0
+
+# Compression libraries
+brotli>=1.0.9
+zstandard>=0.21.0
+
+# AI/ML for neural compression
+transformers>=4.30.0
+torch>=2.0.0
+
+# Image processing
+Pillow>=10.0.0
+
+# Audio processing
+soundfile>=0.12.0
+
+# Encryption
+cryptography>=41.0.0
+
+# Development dependencies
+pytest>=7.4.0
+mkdocs>=1.5.0
+mkdocs-material>=9.0.0
+
+# Note: ZPAQ must be installed separately from https://mattmahoney.net/dc/zpaq.html
+# The zpaq binary should be available in your system PATH

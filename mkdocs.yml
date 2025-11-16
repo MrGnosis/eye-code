@@ -1,0 +1,9 @@
+site_name: EYE-CODE Documentation
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - Usage: usage.md
+  - Plugins: plugins.md
+  - Architecture: architecture.md
